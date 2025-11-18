@@ -1,0 +1,7 @@
+target/
+*.log
+*.jar
+.idea/
+*.iml
+.DS_Store
+
